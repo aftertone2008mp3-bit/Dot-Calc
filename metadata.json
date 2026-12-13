@@ -1,0 +1,6 @@
+{
+  "name": "DOT CALC",
+  "description": "A Nothing OS-inspired monochrome AMOLED multi-functional calculator, scientific engine, programmer toolkit, and unit/currency converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

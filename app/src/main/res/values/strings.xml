@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">DOT CALC</string>
+    <string name="mode_simple">SIMPLE</string>
+    <string name="mode_scientific">SCIENTIFIC</string>
+    <string name="mode_converter">CONVERTER</string>
+    <string name="mode_more">MORE</string>
+    <string name="action_copy">COPY</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_clear">AC</string>
+    <string name="action_delete">DEL</string>
+    <string name="action_swap">SWAP</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_back">BACK</string>
+    <string name="settings_title">SETTINGS</string>
+    <string name="history_title">HISTORY</string>
+    <string name="history_empty">NO CALCULATIONS RECORDED YET</string>
+    <string name="currency_error_offline">Unable to fetch live exchange rates. Check your network connection and try again.</string>
+</resources>
